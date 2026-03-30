@@ -1,0 +1,28 @@
+LANGKAH CEPAT - SIAP PAKAI!
+===========================
+
+IP Komputer: 192.168.1.119 ✓
+IP sudah benar di api_config.dart ✓
+
+TINGGAL 3 LANGKAH:
+
+1. HP CONNECT KE WIFI YANG SAMA
+   - WiFi router: 192.168.1.254
+   - Pastikan HP connect ke WiFi rumah/kantor yang sama
+
+2. JALANKAN BACKEND
+   - Buka folder: ujikom-spp
+   - Double-click: START_SERVER_FOR_MOBILE.bat
+   - Jangan tutup jendela CMD!
+
+3. BUILD APK
+   - Buka folder: ujikom_spp_mobile
+   - Double-click: MENU_MOBILE.bat
+   - Pilih menu 2 (Build APK)
+   - Tunggu 5-10 menit
+   - APK ada di: build\app\outputs\flutter-apk\app-release.apk
+   - Copy ke HP dan install
+
+SELESAI!
+========
+Buka aplikasi di HP, login, dan siap dipakai!

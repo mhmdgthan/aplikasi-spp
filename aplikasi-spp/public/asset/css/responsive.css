@@ -1,0 +1,127 @@
+/* Mobile Responsive Fixes */
+@media (max-width: 768px) {
+    /* Card Header Fixes */
+    .card-header {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 10px;
+    }
+
+    .card-header h5 {
+        margin-bottom: 10px !important;
+    }
+
+    .card-header .d-flex {
+        width: 100%;
+        flex-direction: column !important;
+    }
+
+    .card-header .input-group {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+
+    .card-header .btn {
+        width: 100%;
+    }
+
+    /* Filter Row Fixes */
+    .row.mb-3 .col-md-3,
+    .row.mb-3 .col-md-9,
+    .row.mb-3 .col-md-6 {
+        margin-bottom: 10px;
+    }
+
+    /* Dashboard Cards */
+    .col-xl-3,
+    .col-md-6 {
+        margin-bottom: 1rem;
+    }
+
+    /* Dashboard Stats */
+    .h2 {
+        font-size: 1.5rem !important;
+    }
+
+    .h5 {
+        font-size: 1rem !important;
+    }
+
+    /* Dashboard Quick Actions */
+    .d-grid.gap-2 .btn {
+        font-size: 0.9rem;
+        padding: 0.5rem;
+    }
+
+    /* Detail Tanggungan Siswa - Card Spacing */
+    .row .col-md-4,
+    .row .col-md-6,
+    .row .col-md-12 {
+        margin-bottom: 15px;
+    }
+
+    .card.border-primary,
+    .card.border-success,
+    .card.border-danger {
+        margin-bottom: 15px;
+    }
+
+    /* Table Action Buttons */
+    .table td .btn {
+        margin-bottom: 5px;
+        font-size: 0.85rem;
+        padding: 0.25rem 0.5rem;
+    }
+
+    .table td form {
+        display: block !important;
+        margin-top: 5px;
+    }
+
+    /* Pagination */
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .pagination .page-item {
+        margin: 2px;
+    }
+
+    /* Show entries dropdown */
+    .d-flex.justify-content-between {
+        flex-direction: column !important;
+        gap: 10px;
+    }
+
+    /* Laporan Pembayaran Filter */
+    .row .col-md-3 {
+        margin-bottom: 10px;
+    }
+
+    /* Badge spacing */
+    .badge {
+        display: inline-block;
+        margin: 2px;
+    }
+}
+
+@media (max-width: 576px) {
+    .card-body {
+        padding: 1rem;
+    }
+
+    .table {
+        font-size: 0.85rem;
+    }
+
+    .btn-sm {
+        font-size: 0.75rem;
+        padding: 0.2rem 0.4rem;
+    }
+
+    /* Dashboard - Make icons smaller */
+    .card-body [style*="font-size: 2.5rem"] {
+        font-size: 2rem !important;
+    }
+}
